@@ -1,0 +1,268 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-01-14 13:13:51.892445",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "progress",
+  "date_started",
+  "date_converted",
+  "customer_site",
+  "jpv_admin",
+  "outside_sales",
+  "source",
+  "status",
+  "approval_po",
+  "project_type",
+  "manufacturer",
+  "project_description",
+  "date_quote_sent",
+  "column_break_zsqj",
+  "first_follow_up",
+  "second_follow_up",
+  "date_dead",
+  "quoted_or_tm",
+  "billable_or_nc",
+  "file_folder_made",
+  "entered_in_peachtree",
+  "notes__ref_info__bid_date",
+  "est_gross",
+  "est_net",
+  "quoted_labor",
+  "confined_space",
+  "startup",
+  "confined_startup",
+  "date_invoiced",
+  "date_paid",
+  "invoice",
+  "final_gross_sales",
+  "customer_type"
+ ],
+ "fields": [
+  {
+   "fieldname": "progress",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Progress",
+   "options": "Progress",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_started",
+   "fieldtype": "Date",
+   "label": "Date Started",
+   "reqd": 1
+  },
+  {
+   "fieldname": "date_converted",
+   "fieldtype": "Date",
+   "label": "Date Converted"
+  },
+  {
+   "fieldname": "customer_site",
+   "fieldtype": "Data",
+   "label": "Customer - SITE",
+   "reqd": 1
+  },
+  {
+   "fieldname": "jpv_admin",
+   "fieldtype": "Select",
+   "label": "JPV Admin",
+   "options": "AH\nBH\nDC\nDH\nDK\nEG\nES\nJB\nJG\nJJ\nJS\nKC\nMD\nMS\nMW\nRL\nTS"
+  },
+  {
+   "fieldname": "outside_sales",
+   "fieldtype": "Select",
+   "label": "Outside Sales",
+   "options": "JB\nJG\nJS\nMK"
+  },
+  {
+   "fieldname": "source",
+   "fieldtype": "Select",
+   "label": "Source",
+   "options": "Email\nCall\nOutside Deal\nMfg Ref\nTrade Show\nWebsite\nService Project"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Unconfirmed Order\nConfirmed Order\nProject\nRMA/WARR"
+  },
+  {
+   "fieldname": "approval_po",
+   "fieldtype": "Data",
+   "label": "Approval PO"
+  },
+  {
+   "fieldname": "project_type",
+   "fieldtype": "Select",
+   "label": "Project Type",
+   "options": "Standard Field\nPremium Field\nEmergency Field\nStandard Shop\nPremium Shop"
+  },
+  {
+   "fieldname": "manufacturer",
+   "fieldtype": "Select",
+   "label": "Manufacturer",
+   "options": "Keen\nCla-Val\nBarmesa\nHCP\nWalchem\nWilo"
+  },
+  {
+   "fieldname": "project_description",
+   "fieldtype": "Long Text",
+   "label": "Project Description"
+  },
+  {
+   "fieldname": "date_quote_sent",
+   "fieldtype": "Date",
+   "label": "Date Quote Sent"
+  },
+  {
+   "fieldname": "column_break_zsqj",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "first_follow_up",
+   "fieldtype": "Date",
+   "label": "First Follow Up"
+  },
+  {
+   "fieldname": "second_follow_up",
+   "fieldtype": "Date",
+   "label": "Second Follow Up"
+  },
+  {
+   "fieldname": "date_dead",
+   "fieldtype": "Date",
+   "label": "Date Dead"
+  },
+  {
+   "fieldname": "quoted_or_tm",
+   "fieldtype": "Select",
+   "label": "Quoted or T&M",
+   "options": "Q\nT&M"
+  },
+  {
+   "fieldname": "billable_or_nc",
+   "fieldtype": "Select",
+   "label": "Billable or NC",
+   "options": "Billable\nNC"
+  },
+  {
+   "fieldname": "file_folder_made",
+   "fieldtype": "Select",
+   "label": "File Folder Made",
+   "options": "Y\nN"
+  },
+  {
+   "fieldname": "entered_in_peachtree",
+   "fieldtype": "Select",
+   "label": "Entered in Peachtree",
+   "options": "Y\nN"
+  },
+  {
+   "fieldname": "notes__ref_info__bid_date",
+   "fieldtype": "Small Text",
+   "label": "Notes / Ref Info / Bid Date"
+  },
+  {
+   "fieldname": "est_gross",
+   "fieldtype": "Currency",
+   "label": "Est. Gross"
+  },
+  {
+   "fieldname": "est_net",
+   "fieldtype": "Currency",
+   "label": "Est. Net"
+  },
+  {
+   "fieldname": "quoted_labor",
+   "fieldtype": "Currency",
+   "label": "Quoted Labor"
+  },
+  {
+   "fieldname": "confined_space",
+   "fieldtype": "Select",
+   "label": "Confined Space",
+   "options": "No Confined\nAbated\nPermit Required"
+  },
+  {
+   "fieldname": "startup",
+   "fieldtype": "Currency",
+   "label": "Startup"
+  },
+  {
+   "fieldname": "confined_startup",
+   "fieldtype": "Select",
+   "label": "Confined Startup",
+   "options": "No Confined\nAbated\nPermit Required"
+  },
+  {
+   "fieldname": "date_invoiced",
+   "fieldtype": "Date",
+   "label": "Date Invoiced"
+  },
+  {
+   "fieldname": "date_paid",
+   "fieldtype": "Date",
+   "label": "Date Paid"
+  },
+  {
+   "fieldname": "invoice",
+   "fieldtype": "Data",
+   "label": "Invoice #"
+  },
+  {
+   "fieldname": "final_gross_sales",
+   "fieldtype": "Currency",
+   "label": "Final Gross Sales"
+  },
+  {
+   "fieldname": "customer_type",
+   "fieldtype": "Select",
+   "label": "Customer Type",
+   "options": "Commercial\nIndustrial\nMunicipal\nResidential"
+  },
+  {
+   "default": "PROJ-YYYY-",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Project #",
+   "options": "PROJ-YYYY-",
+   "read_only": 1,
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_calendar_and_gantt": 1,
+ "links": [],
+ "modified": "2026-01-14 21:19:25.678778",
+ "modified_by": "Administrator",
+ "module": "Custom Crm Demo",
+ "name": "Project Tracker",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_site"
+}
